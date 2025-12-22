@@ -12,3 +12,6 @@ function two(){
 
 }
 two();//1 2
+
+
+"use strict"; // which treat all js code as new version
